@@ -1,0 +1,113 @@
+.hero {
+  padding-top: 15vh;
+  padding-bottom: 10vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--apple-bg);
+}
+
+.heroTitle {
+  font-size: min(10vw, 72px);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  color: var(--apple-text);
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+.heroSubtitle {
+  font-size: min(5vw, 24px);
+  font-weight: 500;
+  color: var(--apple-subtext);
+}
+
+.section {
+  padding: 120px 0;
+  background-color: var(--apple-bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.crossSection {
+  background-color: #f5f5f7;
+  width: 100%;
+}
+
+.sectionTitle {
+  font-size: min(10vw, 56px);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--apple-text);
+  max-width: 800px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.description {
+  font-size: 21px;
+  line-height: 1.38;
+  font-weight: 600;
+  letter-spacing: 0.011em;
+  color: var(--apple-subtext);
+  max-width: 600px;
+  text-align: center;
+}
+
+.imageContainer {
+  width: 100%;
+  max-width: 980px;
+  margin-top: 60px;
+  border-radius: 40px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+}
+
+.buttonGroup {
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.buyButton {
+  transition: transform 0.2s ease, background-color 0.2s ease !important;
+  background-color: var(--apple-text) !important;
+}
+
+.buyButton:hover {
+  transform: scale(1.05);
+  background-color: #000 !important;
+}
+
+.appleLink {
+  color: var(--apple-blue);
+  font-weight: 500;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.appleLink:hover {
+  text-decoration: underline;
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  width: 100%;
+  margin-top: 60px;
+}
+
+.specCard {
+  border-radius: 20px;
+  background: #ffffff;
+  border: 1px solid #e5e5e7;
+  transition: transform 0.3s ease;
+}
+
+.specCard:hover {
+  transform: translateY(-5px);
+}
